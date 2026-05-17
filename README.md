@@ -40,4 +40,4 @@
 
 Feel free to reach out if you need a reliable developer and marketer for your project.
 
-📧 your@email.com
+📧 angi.permana@gmail.com

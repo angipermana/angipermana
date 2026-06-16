@@ -142,6 +142,7 @@ BuatWebsitePro.id: Portfolio site + service showcase (dark-mode design, cyan/mag
 ## 🌐 Portfolio
 
 👉 **[buatwebsitepro.id](https://buatwebsitepro.id)**
+👉 **[linkedin](https://www.linkedin.com/in/angi-permana/)**
 
 ---
 
@@ -150,4 +151,3 @@ BuatWebsitePro.id: Portfolio site + service showcase (dark-mode design, cyan/mag
 Feel free to reach out if you need a reliable developer and marketer for your project.
 
 📧 angi.permana@gmail.com
-https://www.linkedin.com/in/angi-permana/

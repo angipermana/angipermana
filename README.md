@@ -30,36 +30,36 @@ Core Services:
 🔗 Marketing Automation & AI Integration
 
 
-Google Ads API + AI agent automation (budget monitoring, negative keyword management, auto-bidding)
-GA4 + Google Search Console + Gemini integration via MCP (Model Context Protocol)
-Autonomous analytics workflows & AI-driven SEO recommendations
-Custom Claude/Gemini prompts for marketing data analysis
+> Google Ads API + AI agent automation (budget monitoring, negative keyword management, auto-bidding)
+> GA4 + Google Search Console + Gemini integration via MCP (Model Context Protocol)
+> Autonomous analytics workflows & AI-driven SEO recommendations
+> Custom Claude/Gemini prompts for marketing data analysis
 
 
 📊 Analytics & Data Infrastructure
 
 
-GA4 Setup & Architecture — GTM implementation, event tracking, custom reports, data validation
-Looker Studio Dashboards — automated client reporting, real-time data visualization
-Google Search Console Integration — search visibility auditing, keyword gap analysis
-Data Automation — eliminate manual reporting, AI-powered insights generation
+> GA4 Setup & Architecture — GTM implementation, event tracking, custom reports, data validation
+> Looker Studio Dashboards — automated client reporting, real-time data visualization
+> Google Search Console Integration — search visibility auditing, keyword gap analysis
+> Data Automation — eliminate manual reporting, AI-powered insights generation
 
 
 📈 Performance Marketing
 
 
-Google Ads Strategy & Execution — Search, Display, Performance Max campaigns
-Conversion Rate Optimization — landing page design, A/B testing, funnel optimization
-Attribution & Analytics — multi-touch conversion tracking, ROI measurement, budget allocation
+> Google Ads Strategy & Execution — Search, Display, Performance Max campaigns
+> Conversion Rate Optimization — landing page design, A/B testing, funnel optimization
+> Attribution & Analytics — multi-touch conversion tracking, ROI measurement, budget allocation
 
 
 🌐 WordPress & Web Development
 
+> High-converting landing pages (Elementor, custom development)
+> E-commerce optimization (Shopify integration, checkout flow analysis)
+> Technical SEO implementation (Core Web Vitals, schema markup, crawl optimization)
+> WordPress automation & custom plugin development
 
-High-converting landing pages (Elementor, custom development)
-E-commerce optimization (Shopify integration, checkout flow analysis)
-Technical SEO implementation (Core Web Vitals, schema markup, crawl optimization)
-WordPress automation & custom plugin development
 ---
 
 🏆 Certifications & Expertise
